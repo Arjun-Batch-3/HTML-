@@ -1,0 +1,26 @@
+.a{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    /* display: flex; */
+}
+.b{
+    height: 100px;
+    width: 100px;  
+    background-color: green;
+}
+.c{
+   height: 100px;
+    width: 100px;  
+    background-color: blue;  
+}
+
+.container{
+    display: flex;/*flex chara kaj korbe na*/
+    gap: 20px;
+    justify-content: center;/*row borabor center*/
+    height: 100vh;/*height na dile column borabaor center a ashbe na vh deyate full screen r majhe align hoyese*/
+    align-items: center;
+    flex-direction: reverse;/*container a element gulo reverse order a organize hobe*/
+    flex-wrap:wrap;/*responsive korte help kore*/
+}
